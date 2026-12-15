@@ -16,7 +16,7 @@
         }
     ],
     "require": {
-        "moox/core": "5.3.2"
+        "moox/core": "5.3.3"
     },
     "autoload": {
         "psr-4": {
@@ -28,12 +28,15 @@
             "providers": [
                 "Moox\\Transform\\TransformServiceProvider"
             ]
+        },
+        "moox": {
+            "stability": "stable"
         }
     },
     "minimum-stability": "stable",
     "prefer-stable": true,
     "require-dev": {
-        "moox/devtools": "5.3.2"
+        "moox/devtools": "5.3.3"
     },
     "autoload-dev": {
         "psr-4": {
